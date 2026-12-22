@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="286" viewBox="0 0 1200 286" role="img" aria-labelledby="title desc">
+  <title id="title">What Varun builds</title>
+  <desc id="desc">Three project areas: real-time communication, AI-assisted hiring, and data analytics.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101729"/>
+      <stop offset="1" stop-color="#151d34"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#49dfbf"/>
+      <stop offset=".55" stop-color="#7799ff"/>
+      <stop offset="1" stop-color="#bd8dff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="286" rx="22" fill="url(#bg)"/>
+  <text x="38" y="48" fill="#edf1ff" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="1.1">A FEW DIRECTIONS I LIKE TO BUILD IN</text>
+  <text x="39" y="72" fill="#8e9ab5" font-family="Arial, sans-serif" font-size="12">Different problems, same goal: make the experience clear and useful.</text>
+  <path d="M120 126H1080" stroke="url(#line)" stroke-width="2" stroke-opacity=".42"/>
+  <circle cx="202" cy="126" r="5" fill="#54dfc2"/>
+  <circle cx="600" cy="126" r="5" fill="#8497ff"/>
+  <circle cx="998" cy="126" r="5" fill="#c28fff"/>
+
+  <g transform="translate(35 94)">
+    <rect x="0" y="42" width="350" height="124" rx="14" fill="#19243a" stroke="#52dfc2" stroke-opacity=".25"/>
+    <circle cx="44" cy="82" r="21" fill="#1b3c43"/>
+    <path d="M31 83h5l4-9 7 17 5-12 4 4h3" fill="none" stroke="#61e3c8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="80" y="72" fill="#64e2c7" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.6">REAL-TIME APPS</text>
+    <text x="80" y="98" fill="#f0f3fc" font-family="Arial, sans-serif" font-size="20" font-weight="700">Streamify</text>
+    <text x="80" y="122" fill="#a2aec5" font-family="Arial, sans-serif" font-size="12">Messaging · video · connection</text>
+  </g>
+
+  <g transform="translate(425 94)">
+    <rect x="0" y="42" width="350" height="124" rx="14" fill="#19243a" stroke="#8797ff" stroke-opacity=".25"/>
+    <circle cx="44" cy="82" r="21" fill="#2a3156"/>
+    <path d="m44 64 4.2 11.8L60 80l-11.8 4.2L44 96l-4.2-11.8L28 80l11.8-4.2L44 64Z" fill="none" stroke="#9aa8ff" stroke-width="1.7" stroke-linejoin="round"/>
+    <circle cx="56" cy="97" r="3" fill="#9aa8ff"/>
+    <text x="80" y="72" fill="#a5b1ff" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.6">AI-ASSISTED HIRING</text>
+    <text x="80" y="98" fill="#f0f3fc" font-family="Arial, sans-serif" font-size="20" font-weight="700">HireSphere</text>
+    <text x="80" y="122" fill="#a2aec5" font-family="Arial, sans-serif" font-size="12">Resume insights · job matching</text>
+  </g>
+
+  <g transform="translate(815 94)">
+    <rect x="0" y="42" width="350" height="124" rx="14" fill="#19243a" stroke="#bd8cff" stroke-opacity=".25"/>
+    <circle cx="44" cy="82" r="21" fill="#3b2a52"/>
+    <path d="M31 93V82h7v11m4 0V69h7v24m4 0V77h7v16" fill="none" stroke="#d0a4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="80" y="72" fill="#d2a6ff" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.6">DATA &amp; ANALYTICS</text>
+    <text x="80" y="98" fill="#f0f3fc" font-family="Arial, sans-serif" font-size="20" font-weight="700">Python notebooks</text>
+    <text x="80" y="122" fill="#a2aec5" font-family="Arial, sans-serif" font-size="12">Explore · interpret · communicate</text>
+  </g>
+  <path d="M202 260h796" stroke="url(#line)" stroke-width="1" stroke-opacity=".32"/>
+  <circle cx="600" cy="260" r="3" fill="#8ea0ff"/>
+</svg>
