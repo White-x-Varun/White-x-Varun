@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Varun Kant Diwakar — full-stack developer building real-time products, AI-assisted workflows, and data tools" width="100%" />
+  <img src="assets/profile-banner.gif" alt="Varun Kant Diwakar — full-stack developer building real-time products, AI-assisted workflows, and data tools" width="100%" />
 </p>
 
 <p align="center">
@@ -21,20 +21,13 @@ I’m a full-stack developer who likes turning practical ideas into polished, us
 | [Data Analytics Major Project](https://github.com/White-x-Varun/Data-Analytics-Major-Project) | A notebook-based data analytics project. | Jupyter Notebook |
 
 <p align="center">
-  <img src="assets/project-map.svg" alt="Project areas: real-time apps with Streamify, AI-assisted hiring with HireSphere, and analytics with Python notebooks" width="100%" />
+  <img src="assets/project-map.gif" alt="Project areas: real-time apps with Streamify, AI-assisted hiring with HireSphere, and analytics with Python notebooks" width="100%" />
 </p>
 
 ## Tools I work with
 
 <p>
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=3178C6" />
-  <img alt="React" src="https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-111827?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
-  <img alt="Express" src="https://img.shields.io/badge/Express-111827?style=for-the-badge&logo=express&logoColor=white" />
-  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-111827?style=for-the-badge&logo=mongodb&logoColor=47A248" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=3776AB" />
-  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-111827?style=for-the-badge&logo=jupyter&logoColor=F37626" />
+  <img src="assets/tool-stack.gif" alt="Animated tool stack: JavaScript, TypeScript, React, Node.js, Express, MongoDB, Python, and Jupyter" width="100%" />
 </p>
 
 ## What I’m exploring
